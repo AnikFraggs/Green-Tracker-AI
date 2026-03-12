@@ -1,0 +1,41 @@
+import { IndianStatesData } from './types';
+
+export const INDIAN_STATES: IndianStatesData = {
+  'Jammu and Kashmir': { coords: { x: 220, y: 80 }, concerns: ['Air Quality', 'Deforestation', 'Glacier Melting'], aqi: 178, temp: 15, humidity: 45, co2: 390, precipitation: 120, trees: 1500 },
+  'Himachal Pradesh': { coords: { x: 240, y: 110 }, concerns: ['Climate Change', 'Landslides', 'Water Scarcity'], aqi: 142, temp: 18, humidity: 50, co2: 385, precipitation: 150, trees: 1800 },
+  'Punjab': { coords: { x: 220, y: 130 }, concerns: ['Stubble Burning', 'Air Pollution', 'Groundwater Depletion'], aqi: 289, temp: 32, humidity: 35, co2: 420, precipitation: 40, trees: 400 },
+  'Haryana': { coords: { x: 240, y: 150 }, concerns: ['Air Pollution', 'Water Crisis', 'Soil Degradation'], aqi: 267, temp: 34, humidity: 30, co2: 415, precipitation: 35, trees: 350 },
+  'Delhi': { coords: { x: 250, y: 155 }, concerns: ['Severe Air Pollution', 'Urban Heat Island', 'Waste Management'], aqi: 312, temp: 35, humidity: 40, co2: 450, precipitation: 20, trees: 200 },
+  'Uttarakhand': { coords: { x: 260, y: 120 }, concerns: ['Deforestation', 'Glacial Retreat', 'Flash Floods'], aqi: 156, temp: 22, humidity: 60, co2: 380, precipitation: 180, trees: 2100 },
+  'Rajasthan': { coords: { x: 200, y: 180 }, concerns: ['Desertification', 'Water Scarcity', 'Heat Waves'], aqi: 198, temp: 42, humidity: 20, co2: 400, precipitation: 10, trees: 150 },
+  'Uttar Pradesh': { coords: { x: 280, y: 170 }, concerns: ['Air Pollution', 'River Pollution', 'Crop Burning'], aqi: 234, temp: 33, humidity: 55, co2: 410, precipitation: 80, trees: 600 },
+  'Bihar': { coords: { x: 320, y: 180 }, concerns: ['Flooding', 'Air Quality', 'Erosion'], aqi: 201, temp: 31, humidity: 65, co2: 405, precipitation: 110, trees: 800 },
+  'Sikkim': { coords: { x: 340, y: 140 }, concerns: ['Landslides', 'Glacier Loss', 'Biodiversity Threat'], aqi: 89, temp: 18, humidity: 75, co2: 360, precipitation: 250, trees: 2800 },
+  'Arunachal Pradesh': { coords: { x: 370, y: 140 }, concerns: ['Deforestation', 'Biodiversity Loss', 'Climate Shifts'], aqi: 67, temp: 20, humidity: 80, co2: 355, precipitation: 280, trees: 3200 },
+  'Nagaland': { coords: { x: 380, y: 170 }, concerns: ['Deforestation', 'Soil Erosion', 'Jhum Cultivation'], aqi: 78, temp: 24, humidity: 78, co2: 365, precipitation: 190, trees: 2500 },
+  'Manipur': { coords: { x: 380, y: 185 }, concerns: ['Deforestation', 'Water Pollution', 'Habitat Loss'], aqi: 82, temp: 25, humidity: 76, co2: 368, precipitation: 170, trees: 2400 },
+  'Mizoram': { coords: { x: 370, y: 200 }, concerns: ['Deforestation', 'Landslides', 'Biodiversity Loss'], aqi: 71, temp: 23, humidity: 82, co2: 358, precipitation: 220, trees: 3000 },
+  'Tripura': { coords: { x: 360, y: 195 }, concerns: ['Deforestation', 'Soil Degradation', 'Flooding'], aqi: 94, temp: 28, humidity: 75, co2: 375, precipitation: 200, trees: 1900 },
+  'Meghalaya': { coords: { x: 350, y: 180 }, concerns: ['Erosion', 'Mining Pollution', 'Forest Degradation'], aqi: 86, temp: 21, humidity: 85, co2: 370, precipitation: 400, trees: 2600 },
+  'Assam': { coords: { x: 360, y: 165 }, concerns: ['Flooding', 'River Erosion', 'Air Quality'], aqi: 112, temp: 29, humidity: 70, co2: 385, precipitation: 180, trees: 1500 },
+  'West Bengal': { coords: { x: 330, y: 200 }, concerns: ['Air Pollution', 'Coastal Erosion', 'Arsenic Contamination'], aqi: 187, temp: 30, humidity: 78, co2: 405, precipitation: 140, trees: 900 },
+  'Jharkhand': { coords: { x: 320, y: 200 }, concerns: ['Deforestation', 'Mining Pollution', 'Water Scarcity'], aqi: 176, temp: 32, humidity: 55, co2: 400, precipitation: 90, trees: 1100 },
+  'Odisha': { coords: { x: 320, y: 230 }, concerns: ['Cyclones', 'Coastal Erosion', 'Mining Impact'], aqi: 143, temp: 31, humidity: 68, co2: 390, precipitation: 130, trees: 1300 },
+  'Chhattisgarh': { coords: { x: 290, y: 220 }, concerns: ['Deforestation', 'Mining Pollution', 'Air Quality'], aqi: 168, temp: 33, humidity: 50, co2: 395, precipitation: 100, trees: 1600 },
+  'Madhya Pradesh': { coords: { x: 250, y: 210 }, concerns: ['Deforestation', 'Water Scarcity', 'Soil Degradation'], aqi: 172, temp: 36, humidity: 40, co2: 398, precipitation: 70, trees: 1200 },
+  'Gujarat': { coords: { x: 190, y: 210 }, concerns: ['Industrial Pollution', 'Coastal Erosion', 'Water Stress'], aqi: 214, temp: 38, humidity: 45, co2: 410, precipitation: 40, trees: 500 },
+  'Maharashtra': { coords: { x: 220, y: 250 }, concerns: ['Air Pollution', 'Water Crisis', 'Urban Heat'], aqi: 189, temp: 30, humidity: 65, co2: 408, precipitation: 200, trees: 1000 },
+  'Goa': { coords: { x: 200, y: 280 }, concerns: ['Coastal Erosion', 'Tourism Impact', 'Waste Management'], aqi: 98, temp: 29, humidity: 80, co2: 375, precipitation: 250, trees: 2000 },
+  'Karnataka': { coords: { x: 210, y: 300 }, concerns: ['Water Scarcity', 'Deforestation', 'Urban Pollution'], aqi: 134, temp: 28, humidity: 60, co2: 392, precipitation: 110, trees: 1400 },
+  'Telangana': { coords: { x: 260, y: 270 }, concerns: ['Water Scarcity', 'Air Quality', 'Heat Waves'], aqi: 156, temp: 35, humidity: 45, co2: 402, precipitation: 60, trees: 800 },
+  'Andhra Pradesh': { coords: { x: 280, y: 290 }, concerns: ['Coastal Vulnerability', 'Water Scarcity', 'Cyclones'], aqi: 141, temp: 34, humidity: 55, co2: 395, precipitation: 90, trees: 900 },
+  'Tamil Nadu': { coords: { x: 250, y: 330 }, concerns: ['Water Crisis', 'Coastal Erosion', 'Heat Stress'], aqi: 152, temp: 33, humidity: 60, co2: 398, precipitation: 100, trees: 1100 },
+  'Kerala': { coords: { x: 210, y: 340 }, concerns: ['Flooding', 'Coastal Erosion', 'Landslides'], aqi: 87, temp: 28, humidity: 85, co2: 370, precipitation: 300, trees: 2500 },
+};
+
+export const QUOTES = [
+  { quote: "The Earth does not belong to us, we belong to the Earth.", author: "Chief Seattle" },
+  { quote: "We do not inherit the Earth from our ancestors; we borrow it from our children.", author: "Native American Proverb" },
+  { quote: "The environment is where we all meet; where we all have a mutual interest.", author: "Lady Bird Johnson" },
+  { quote: "What we are doing to the forests of the world is but a mirror reflection of what we are doing to ourselves.", author: "Mahatma Gandhi" },
+];
